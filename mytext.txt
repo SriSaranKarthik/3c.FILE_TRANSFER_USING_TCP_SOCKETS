@@ -1,0 +1,4 @@
+Hello Client!
+This is a TCP socket file transfer experiment.
+The file is being transferred from the server to the client.
+Computer Networks Experiment 3C.
